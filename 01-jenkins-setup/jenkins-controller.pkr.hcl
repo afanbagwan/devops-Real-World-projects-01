@@ -1,6 +1,6 @@
 variable "ami_id" {
   type    = string
-  default = "ami-0f880068ea8cb0f49"
+  default = "ami-04b4f1a9cf54c11d0"
 }
 
 variable "efs_mount_point" {
@@ -15,7 +15,7 @@ locals {
 source "amazon-ebs" "jenkins" {
   ami_name      = "${local.app_name}"
   instance_type = "t2.micro"
-  region        = "ap-south-1"
+  region        = "us-west-2"
   source_ami    = "${var.ami_id}"
   ssh_username  = "ubuntu"
   tags = {
