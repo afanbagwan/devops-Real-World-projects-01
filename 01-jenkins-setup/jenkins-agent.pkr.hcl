@@ -4,7 +4,7 @@ locals {
 
 source "amazon-ebs" "jenkins" {
   ami_name             = "${local.agent_app_name}"
-  instance_type        = "t2.micro"
+  instance_type        = "t3.micro"
   region               = "ap-south-1"
   availability_zone    = "ap-south-1b"
   source_ami           = "${var.ami_id}"
