@@ -5,7 +5,7 @@ locals {
 source "amazon-ebs" "jenkins" {
   ami_name      = "${local.controller_app_name}"
   instance_type = "t2.micro"
-  region        = "us-west-2"
+  region        = "ap-south-1"
   source_ami    = "${var.ami_id}"
   ssh_username  = "ubuntu"
   tags = {
