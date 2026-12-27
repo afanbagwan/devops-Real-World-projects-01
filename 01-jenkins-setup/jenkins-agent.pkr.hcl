@@ -5,8 +5,8 @@ locals {
 source "amazon-ebs" "jenkins" {
   ami_name             = "${local.agent_app_name}"
   instance_type        = "t2.micro"
-  region               = "us-west-2"
-  availability_zone    = "us-west-2b"
+  region               = "ap-south-1"
+  availability_zone    = "ap-south-1b"
   source_ami           = "${var.ami_id}"
   ssh_username         = "ubuntu"
   iam_instance_profile = "jenkins-instance-profile"
